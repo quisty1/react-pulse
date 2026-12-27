@@ -8,7 +8,6 @@
 
 [![CI](https://img.shields.io/badge/CI-GitHub%20Actions-0F1C1A?logo=github)](.github/workflows/ci.yml)
 [![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![License](https://img.shields.io/badge/license-MIT-2DD4BF)](LICENSE)
 
 > To try the app, follow the local setup below and sign in with the seeded demo account.
 
@@ -213,10 +212,6 @@ pnpm --filter @pulse/web storybook
 2. Run `pnpm lint`, `pnpm typecheck`, `pnpm test` before opening a PR
 3. Keep FSD public APIs via `index.ts`
 
-### License
-
-MIT
-
 ## Русский
 
 Мессенджер для команд: рабочие пространства, каналы, треды, личные и групповые переписки. Сообщения приходят через Socket.IO; есть реакции, упоминания, поиск, вложения, уведомления и интерфейс на русском и английском.
@@ -237,4 +232,4 @@ pnpm dev
 
 ### Устройство и проверки
 
-`apps/web` — React SPA; `apps/api` — Express, Prisma и Socket.IO; `packages/shared` — типы и схемы Zod. Модель данных и события описаны в [документации архитектуры](docs/architecture.md) и [справочнике Socket.IO](docs/socket-events.md). Для проверки используйте `pnpm lint`, `pnpm typecheck`, `pnpm test` и `pnpm test:e2e`. Лицензия — [MIT](LICENSE).
+`apps/web` — React SPA; `apps/api` — Express, Prisma и Socket.IO; `packages/shared` — типы и схемы Zod. Модель данных и события описаны в [документации архитектуры](docs/architecture.md) и [справочнике Socket.IO](docs/socket-events.md). Для проверки используйте `pnpm lint`, `pnpm typecheck`, `pnpm test` и `pnpm test:e2e`.
