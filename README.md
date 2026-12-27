@@ -18,10 +18,6 @@ After seeding:
 - Email: `demo@pulse.app`
 - Password: `Demo123!`
 
-### Screenshots
-
-![Engineering channel in the sample workspace](docs/screenshots/engineering.png)
-
 ### Features
 
 - Auth with JWT access + httpOnly refresh cookies
