@@ -21,7 +21,7 @@ After seeding:
 
 ### Screenshots
 
-See the [screenshot and demo guide](docs/screenshots/README.md) for the capture checklist.
+![Engineering channel in the sample workspace](docs/screenshots/engineering.png)
 
 ### Features
 
