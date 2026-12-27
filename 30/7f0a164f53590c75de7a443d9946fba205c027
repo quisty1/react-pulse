@@ -1,0 +1,23 @@
+apps/api/package.json
+  s_df26f1e1dd54c3::t_4abf30203fefd5 60
+apps/web/package.json
+  s_df26f1e1dd54c3::t_e0c4e66d483055 83
+packages/shared/package.json
+  s_df26f1e1dd54c3::t_a0208333a5d14d 26
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "307f0a164f53590c75de7a443d9946fba205c027",
+  "prompts": {},
+  "sessions": {
+    "s_df26f1e1dd54c3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2b802-2264-7043-9913-c31f273d4b1d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Брагин Ярослав <bragin.yaroslav@zoloto585.ru>"
+    }
+  }
+}
