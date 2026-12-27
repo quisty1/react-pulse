@@ -40,7 +40,7 @@ See the [screenshot and demo guide](docs/screenshots/README.md) for the capture 
 
 **API:** Node.js, Express, Prisma, PostgreSQL, Socket.IO, Argon2, Helmet, rate limiting, Swagger UI
 
-**Ops:** pnpm monorepo, Docker Compose, GitHub Actions CI, deploy workflow template
+**Ops:** pnpm monorepo, Docker Compose, GitHub Actions CI
 
 ### Architecture
 
@@ -164,19 +164,6 @@ pnpm test
 pnpm test:e2e
 pnpm --filter @pulse/web storybook
 ```
-
-### Deployment (template)
-
-Deploy workflow is a **manual template** (`.github/workflows/deploy.yml`) for VPS + Docker Compose over SSH.
-
-Required GitHub Secrets (when you choose to enable it):
-
-- `SSH_HOST`
-- `SSH_USER`
-- `SSH_KEY`
-- `DEPLOY_PATH`
-
-This repository targets GitHub portfolio publishing; hosted live demo is optional.
 
 ### Security decisions
 
